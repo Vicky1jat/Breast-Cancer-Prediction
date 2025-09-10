@@ -22,7 +22,6 @@ Early detection significantly improves breast cancer survival rates. This projec
 - Build a robust ML model that generalizes well on unseen data
 - Maintain interpretability for healthcare relevance
 - Provide predictions through an accessible and intuitive UI
-
 ---
 
 ## 🧠 Technologies & Tools
